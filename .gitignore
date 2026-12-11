@@ -2,6 +2,8 @@ __pycache__/
 *.py[cod]
 .venv/
 .env
+node_modules/
+client/dist/
 shopflow.db
 *.db-shm
 *.db-wal
